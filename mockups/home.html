@@ -303,8 +303,10 @@
   .hero .proof{margin-top:28px}
   @media (max-width:900px){.strip .addr,.strip .mail{display:none} .ticker div{font-size:18px;padding:8px 0} .hero .wrap{padding-top:28px;padding-bottom:40px}
     .mock-note{top:0;bottom:auto;right:auto;left:50%;transform:translateX(-50%);font-size:9px;line-height:1;padding:1px 5px;border-top:0}}
-  @media (max-width:600px){.hero h1{font-size:min(46px,10.8vw)}}
-  @media (prefers-reduced-motion:reduce){.ticker{white-space:normal} .ticker div{display:flex;flex-wrap:wrap;justify-content:center;width:100%;padding:8px 16px;font-size:18px} .ticker .dup{display:none} .ticker span{margin:0 8px}}
+  .hero .wrap>*{min-width:0}
+  /* "SHIRTS. SIGNS. WRAPS." is ~8.62em wide in Anton: 9.4vw fits 320/360/390 inside 24px side padding */
+  @media (max-width:600px){.hero h1{font-size:min(46px,9.4vw)}}
+  @media (prefers-reduced-motion:reduce){.ticker{white-space:normal} .ticker div{display:flex;flex-wrap:wrap;justify-content:center;width:100%;padding:8px 16px;font-size:18px} .ticker .dup{display:none} .ticker .dot{display:none} .ticker div{gap:4px 18px} .ticker span{margin:0}}
 </style>
 </head>
 <body>
