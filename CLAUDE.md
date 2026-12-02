@@ -1,6 +1,6 @@
-# Readline Design and Sign website
+# Redline Design and Sign website
 
-Website redesign for **Readline Design and Sign**. This repo is separate from WI Shooting Hours.
+Website redesign for **Redline Design and Sign**. This repo is separate from WI Shooting Hours.
 
 > Fill in the TODOs below at the start of the first session. Every department reads this file first.
 

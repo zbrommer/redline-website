@@ -1,6 +1,6 @@
 ---
 name: company-sprint
-description: Run one sprint of the Readline Design and Sign website team. The main session acts as chief of staff, dispatches the department agents (engineering, qa, ui-ux, product-marketing, research, competitive-intel, business-strategy, finops, secops), triages their proposals onto the kanban board, gets Engineering's work verified by QA, and tells the owner only about exceptions. Use when asked to run a sprint, "work the board", or run the team.
+description: Run one sprint of the Redline Design and Sign website team. The main session acts as chief of staff, dispatches the department agents (engineering, qa, ui-ux, product-marketing, research, competitive-intel, business-strategy, finops, secops), triages their proposals onto the kanban board, gets Engineering's work verified by QA, and tells the owner only about exceptions. Use when asked to run a sprint, "work the board", or run the team.
 ---
 
 # Company sprint
