@@ -170,7 +170,7 @@
   .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
   .tabs button{font:inherit;font-weight:700;font-size:14px;letter-spacing:.04em;min-height:44px;padding:8px 16px;border:1px solid #cfcac0;background:#fbfaf8;color:var(--ink);cursor:pointer}
   .tabs button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
-  .gallery{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:12px}
+  .gallery{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:200px;gap:12px}
   .gallery .ph{flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:4px}
   .gallery .ph small{font-size:10px;letter-spacing:.14em;color:#9a968e}
   .gallery .ph strong{font-size:13px;color:#4a4842;letter-spacing:.06em}
@@ -180,7 +180,7 @@
   /* 6-col grid, every row full: [g1 3x2][g2 3] / [g3 2][g4 1] / [g5 3][g6 3] / [g7 3][g8 3] */
   .g1{grid-column:span 3;grid-row:span 2}.g2{grid-column:span 3}.g3{grid-column:span 2}.g4{grid-column:span 1}
   .g5{grid-column:span 3}.g6{grid-column:span 3}.g7{grid-column:span 3}.g8{grid-column:span 3}
-  @media (max-width:560px){.tile figcaption{padding:14px 10px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+  @media (max-width:560px){.tile figcaption{padding:14px 10px 8px}}
   .gallery.filtered{grid-template-columns:repeat(3,1fr);grid-auto-rows:190px}
   .gallery.filtered>*{grid-column:span 1;grid-row:span 1}
   .gallery [hidden]{display:none}
@@ -292,6 +292,19 @@
   footer a{color:#fff;text-decoration:none}
   .mock-note{position:fixed;bottom:14px;right:14px;z-index:50;background:#fff4c2;color:#5a4a00;font-size:12px;font-weight:700;padding:8px 12px;border:1px solid #e8d77a}
   @media (max-width:900px){.mock-note{bottom:76px;right:8px;font-size:11px;padding:5px 8px}}
+  /* ticker under header, compact hero, reduced-motion ticker */
+  .ticker{border-top:0}
+  .ticker div{padding:10px 0;font-size:22px;line-height:1.1}
+  .hero .wrap{padding-top:clamp(32px,5vh,64px);padding-bottom:clamp(32px,5vh,64px)}
+  @media (min-width:901px){.hero .wrap{grid-template-columns:1.25fr .75fr}}
+  .hero h1{font-size:clamp(38px,5.6vw,80px)}
+  .hero h1 .nb{white-space:nowrap}
+  .hero p.lede{margin:16px 0 24px}
+  .hero .proof{margin-top:28px}
+  @media (max-width:900px){.strip .addr,.strip .mail{display:none} .ticker div{font-size:18px;padding:8px 0} .hero .wrap{padding-top:28px;padding-bottom:40px}
+    .mock-note{top:0;bottom:auto;right:auto;left:50%;transform:translateX(-50%);font-size:9px;line-height:1;padding:1px 5px;border-top:0}}
+  @media (max-width:600px){.hero h1{font-size:min(46px,10.8vw)}}
+  @media (prefers-reduced-motion:reduce){.ticker{white-space:normal} .ticker div{display:flex;flex-wrap:wrap;justify-content:center;width:100%;padding:8px 16px;font-size:18px} .ticker .dup{display:none} .ticker span{margin:0 8px}}
 </style>
 </head>
 <body>
@@ -299,8 +312,8 @@
 
 <div class="strip on-dark">
   <div class="wrap">
-    <span>113 W Lincoln St, downtown Augusta, WI · next to Mulligan's</span>
-    <span><a href="tel:+15803393857">(580) 339-3857</a> &nbsp;·&nbsp; <a href="mailto:redlinedesignandsign@gmail.com">redlinedesignandsign@gmail.com</a></span>
+    <span class="addr">113 W Lincoln St, downtown Augusta, WI · next to Mulligan's</span>
+    <span><a href="tel:+15803393857">(580) 339-3857</a> <span class="mail">&nbsp;·&nbsp; </span><a class="mail" href="mailto:redlinedesignandsign@gmail.com">redlinedesignandsign@gmail.com</a></span>
   </div>
 </div>
 
@@ -323,13 +336,18 @@
   </div>
 </header>
 
+<div class="ticker" aria-hidden="true"><div>
+  <span>T-Shirts</span><span class="dot">●</span><span>Hats</span><span class="dot">●</span><span>Embroidery</span><span class="dot">●</span><span>DTF Transfers</span><span class="dot">●</span><span>Banners</span><span class="dot">●</span><span>Yard Signs</span><span class="dot">●</span><span>Vehicle Graphics</span><span class="dot">●</span><span>Race Wraps</span><span class="dot">●</span><span>Cornhole Wraps</span><span class="dot">●</span>
+  <span class="dup">T-Shirts</span><span class="dot dup">●</span><span class="dup">Hats</span><span class="dot dup">●</span><span class="dup">Embroidery</span><span class="dot dup">●</span><span class="dup">DTF Transfers</span><span class="dot dup">●</span><span class="dup">Banners</span><span class="dot dup">●</span><span class="dup">Yard Signs</span><span class="dot dup">●</span><span class="dup">Vehicle Graphics</span><span class="dot dup">●</span><span class="dup">Race Wraps</span><span class="dot dup">●</span><span class="dup">Cornhole Wraps</span><span class="dot dup">●</span>
+</div></div>
+
 <main id="main" tabindex="-1">
 <section class="hero on-dark" id="top" style="padding:0">
   <div class="wrap">
     <div>
       <div class="eyebrow" style="color:#ff8a95">Downtown Augusta, WI · Since 2021</div>
-      <h1>Shirts. Signs. Wraps. <em>Made in Augusta.</em></h1>
-      <p class="lede">Custom apparel, embroidery, banners and vehicle graphics, designed and printed in our shop on Lincoln Street. Most orders are ready 7–10 business days after you approve the proof, and rush is available for an extra charge.</p>
+      <h1><span class="nb">Shirts. Signs. Wraps.</span> <em>Made in Augusta.</em></h1>
+      <p class="lede">Custom apparel, embroidery, banners and vehicle graphics, designed and printed in our shop on Lincoln Street.</p>
       <div class="ctas">
         <a class="btn btn-red" href="#quote">Start a Quote →</a>
         <a class="btn btn-ghost" href="tel:+15803393857">Call (580) 339-3857</a>
@@ -349,10 +367,6 @@
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div>
-  <span>T-Shirts</span><span class="dot">●</span><span>Hats</span><span class="dot">●</span><span>Embroidery</span><span class="dot">●</span><span>DTF Transfers</span><span class="dot">●</span><span>Banners</span><span class="dot">●</span><span>Yard Signs</span><span class="dot">●</span><span>Vehicle Graphics</span><span class="dot">●</span><span>Race Wraps</span><span class="dot">●</span><span>Cornhole Wraps</span><span class="dot">●</span>
-  <span>T-Shirts</span><span class="dot">●</span><span>Hats</span><span class="dot">●</span><span>Embroidery</span><span class="dot">●</span><span>DTF Transfers</span><span class="dot">●</span><span>Banners</span><span class="dot">●</span><span>Yard Signs</span><span class="dot">●</span><span>Vehicle Graphics</span><span class="dot">●</span><span>Race Wraps</span><span class="dot">●</span><span>Cornhole Wraps</span><span class="dot">●</span>
-</div></div>
 
 <!-- Reviews strip: add when the owner has reviews -->
 
@@ -382,7 +396,7 @@
         <div class="body"><h3>Vehicle Graphics</h3><p>Door logos, lettering and partial wraps that turn your truck into an ad.</p><a class="more" href="#quote?svc=vehicle">Quote this →</a></div>
       </article>
       <article class="svc">
-        <img loading="lazy" class="photo" src="img/svc-fleet-flatbed.jpg" width="960" height="720" style="object-position:60% 55%" alt="Red flatbed work truck with a contracting company logo and phone number on the door">
+        <img loading="lazy" class="photo" src="img/svc-fleet-flatbed.jpg" width="960" height="720" style="object-position:30% 55%" alt="Red flatbed work truck with a contracting company logo and phone number on the door">
         <div class="body"><h3>Fleet Graphics</h3><p>Matching graphics across every truck, van and trailer, so your crew looks like one company.</p><a class="more" href="#quote?svc=vehicle">Quote this →</a></div>
       </article>
       <article class="svc wide">
@@ -420,7 +434,7 @@
       <button type="button" data-filter="vehicles" aria-pressed="false">Vehicles &amp; Racing</button>
     </div>
     <div class="gallery" id="gallery">
-      <figure class="tile g1" data-cat="signs"><img loading="lazy" src="img/work-welcome-banner.jpg" width="1069" height="800" style="object-position:50% 45%" alt="Banner with dandelions against a blue sky reading Welcome Home Grandma Jean!"><figcaption>Welcome home banner</figcaption></figure>
+      <figure class="tile g1" data-cat="signs"><img loading="lazy" src="img/work-welcome-banner.jpg" width="1069" height="800" style="object-position:50% 45%" alt="Banner with dandelions against a blue sky reading Welcome Home Grandma Jean!"><figcaption>Welcome banner</figcaption></figure>
       <figure class="tile g2" data-cat="signs"><img loading="lazy" src="img/work-farm-sign.jpg" width="1069" height="800" style="object-position:50% 45%" alt="Large white farm sign with an American flag, tractor and combine logo, propped against a storefront"><figcaption>Business sign</figcaption></figure>
       <figure class="tile g3" data-cat="apparel"><img loading="lazy" src="img/work-contractor-tee.jpg" width="1069" height="800" alt="Red t-shirt printed with a contracting company logo and phone number"><figcaption>Company tees</figcaption></figure>
       <figure class="tile g4" data-cat="apparel"><img loading="lazy" src="img/work-firetruck-tee.jpg" width="720" height="960" style="object-position:50% 35%" alt="Black t-shirt printed with I Still Play With Trucks above a fire truck graphic"><figcaption>Graphic tee</figcaption></figure>
