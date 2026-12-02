@@ -123,6 +123,8 @@
   img{max-width:100%;display:block}
   /* <picture> wrappers must not add a box: the <img> stays the grid/flex item */
   picture{display:contents}
+  /* with display:contents, <source> would otherwise become its own (empty) grid/flex item */
+  picture>source{display:none}
   .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
   .eyebrow{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
   h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:1;letter-spacing:.01em}
@@ -648,7 +650,8 @@
       <p style="color:var(--muted)">Next to Mulligan's Bar and Grill. About 20 minutes east of Eau Claire on US-12.</p>
       <dl class="info">
         <div><dt>Address</dt><dd>113 W Lincoln St<br>Augusta, WI 54722</dd></div>
-        <div><dt>Hours</dt><dd><span class="todo">TODO: confirm hours</span></dd></div>
+        <!-- Real business hours still needed from the owner; replace this fallback and add openingHoursSpecification to the schema -->
+        <div><dt>Hours</dt><dd><a href="tel:+15803393857">Call for current hours</a></dd></div>
         <div><dt>Phone</dt><dd><a href="tel:+15803393857">(580) 339-3857</a></dd></div>
         <div><dt>Email</dt><dd><a href="mailto:redlinedesignandsign@gmail.com">redlinedesignandsign@<wbr>gmail.com</a></dd></div>
       </dl>
