@@ -180,6 +180,7 @@
   /* 6-col grid, every row full: [g1 3x2][g2 3] / [g3 2][g4 1] / [g5 3][g6 3] / [g7 3][g8 3] */
   .g1{grid-column:span 3;grid-row:span 2}.g2{grid-column:span 3}.g3{grid-column:span 2}.g4{grid-column:span 1}
   .g5{grid-column:span 3}.g6{grid-column:span 3}.g7{grid-column:span 3}.g8{grid-column:span 3}
+  @media (max-width:560px){.tile figcaption{padding:14px 10px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
   .gallery.filtered{grid-template-columns:repeat(3,1fr);grid-auto-rows:190px}
   .gallery.filtered>*{grid-column:span 1;grid-row:span 1}
   .gallery [hidden]{display:none}
@@ -425,7 +426,7 @@
       <figure class="tile g4" data-cat="apparel"><img loading="lazy" src="img/work-firetruck-tee.jpg" width="720" height="960" style="object-position:50% 35%" alt="Black t-shirt printed with I Still Play With Trucks above a fire truck graphic"><figcaption>Graphic tee</figcaption></figure>
       <figure class="tile g5" data-cat="vehicles"><img loading="lazy" src="img/work-semi-pinstripes.jpg" width="960" height="720" style="object-position:50% 55%" alt="White semi tractor with green and black stripe graphics and company lettering on the sleeper"><figcaption>Semi stripes &amp; lettering</figcaption></figure>
       <figure class="tile g6" data-cat="signs"><img loading="lazy" src="img/work-cornhole-boards.jpg" width="960" height="720" style="object-position:50% 40%" alt="Pair of cornhole boards wrapped with a semi truck grille design and company name"><figcaption>Cornhole boards</figcaption></figure>
-      <figure class="tile g7" data-cat="vehicles"><img loading="lazy" src="img/work-917-race-car.jpg" width="960" height="720" style="object-position:50% 42%" alt="Orange and blue number 917 race car with a checkered wrap and sponsor logos"><figcaption>Race car wrap</figcaption></figure>
+      <figure class="tile g7" data-cat="vehicles"><img loading="lazy" src="img/work-917-race-car.jpg" width="960" height="720" style="object-position:50% 25%" alt="Orange and blue number 917 race car with a checkered wrap and sponsor logos"><figcaption>Race car wrap</figcaption></figure>
       <figure class="tile g8" data-cat="vehicles"><img loading="lazy" src="img/work-rear-window-perf.jpg" width="960" height="720" style="object-position:50% 45%" alt="Pickup rear window covered in a perforated American flag and Navy veteran graphic"><figcaption>Rear window perf</figcaption></figure>
     </div>
   </div>
